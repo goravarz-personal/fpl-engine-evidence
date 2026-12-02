@@ -1,0 +1,12 @@
+{
+  "bootstrap": {
+    "received_at": "2026-12-02T17:50:18.234613+00:00",
+    "sha256": "270cccf2fc970c7d6f0a770632138333c0469a0049fb04397bba3f778be049e8",
+    "source": "https://fantasy.premierleague.com/api/bootstrap-static/"
+  },
+  "fixtures": {
+    "received_at": "2026-12-02T17:50:18.286327+00:00",
+    "sha256": "310d71790de1754cba93e2443df1cfb05b328c36cd9475dcfe3a4f76a3687786",
+    "source": "https://fantasy.premierleague.com/api/fixtures/"
+  }
+}
