@@ -1,0 +1,15 @@
+{
+  "artifact_id": 15636824443,
+  "artifact_sha256": "61b68abea5f29abcc8c263e95db4cb06fbfadfa8d60eaddb5d1e0ba0739a87c6",
+  "created_at": "2026-12-02T17:49:23Z",
+  "files": {
+    "acceptance/46934682076-1/bootstrap.json": "874a41ef3484f54270718cbb4bb2c58eef424759390b476c86024d42a205b325",
+    "acceptance/46934682076-1/fixtures.json": "310d71790de1754cba93e2443df1cfb05b328c36cd9475dcfe3a4f76a3687786",
+    "acceptance/46934682076-1/receipts.json": "6de1c20f99bfb4862dec521b247ccfae9a3ef30e4b663b2a6028e577c78aa82d"
+  },
+  "observed_at": "2026-12-02T17:49:24+00:00",
+  "packet_sha256": "828e173c5f2d93b8b41f621747c04c77f4806985146deb28d41265761e4e07d6",
+  "provider": "GitHub Actions",
+  "repository_id": 1480978469,
+  "run_id": 46934682076
+}
