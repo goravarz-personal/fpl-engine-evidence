@@ -1,0 +1,65 @@
+{
+  "availability_cap": false,
+  "bench": [
+    95,
+    31,
+    422,
+    497
+  ],
+  "captain": 295,
+  "chip": "wildcard",
+  "deadline": "2026-12-05T11:00:00+00:00",
+  "expected_net_points": 91.25,
+  "forecast_prior_fixtures": 0,
+  "forecasting_settings": {
+    "club_games": 5,
+    "free_only": true
+  },
+  "frozen_at": "2026-12-05T06:00:00+00:00",
+  "hit_points": 0,
+  "hypothetical_draft": false,
+  "incoming": [
+    52,
+    87,
+    249,
+    368,
+    529
+  ],
+  "initial_state_sha256": "8056e7e9815a04c4711bccb8729445e44493fad1841396e1a197706a9b1ae16a",
+  "input_digests": [
+    "34138bd8b6ccf2d6704726de2bd0e008cb4e696cff99ab67704a3a89056afbcd",
+    "310d71790de1754cba93e2443df1cfb05b328c36cd9475dcfe3a4f76a3687786",
+    "7ca83bd3d917fb507ab78bffe502db17679455bd31be58b95d62586cc3f694b3",
+    "339c7619297458851ed58549f889b19ae5bdc9c6d9d0e41b16131ee687a799d0",
+    "4e334d7c8bc54ff345f6a294453c890d87d6315edcf191d341dcb4263369a207",
+    "2f596b8cb3144873e5e94e30446b6458283251c6826183e37312b9dbf25d468f",
+    "be76fab13d372d7391ff25680c6f385cbc7828f3c74ee111bf13112eba8f50d7",
+    "096cebee2e29019b520dead7e234c1869f54c482f1a0983541631f20e15ee7e2",
+    "a240b9a7d94dcf16fb41efb0febd4a9f7b0c7ab72d98e29f9927c1e033c0799f"
+  ],
+  "model_revision": "661eaa9e5f5a5f412a868a6b78c7b9e3cd553ea7",
+  "outgoing": [
+    4,
+    166,
+    161,
+    184,
+    385
+  ],
+  "schema": 1,
+  "season": "2026-27",
+  "starters": [
+    52,
+    60,
+    68,
+    79,
+    87,
+    249,
+    295,
+    366,
+    368,
+    112,
+    529
+  ],
+  "vice": 52,
+  "week": 14
+}

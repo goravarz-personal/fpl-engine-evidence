@@ -1,0 +1,13 @@
+{
+  "classification": "SYNTHETIC_OFFLINE_CLOCK_GW14_NOT_PROSPECTIVE",
+  "full_player_pool": 675,
+  "historical_origin": "2026-12-05T11:00:00+00:00",
+  "phase_seconds": {
+    "archived_endpoint_reads": 0.0073113189999958195,
+    "planning_and_freeze": 120.319877,
+    "sealing": 0.064095
+  },
+  "real_completed_at": "2026-12-02T18:17:37.111294+00:00",
+  "source_sha256": "7930b506cf58a725537045639e708760b645ee0bdbc4acd19a731c8ece6bb69c",
+  "synthetic_clock": "2026-12-05T06:00:00+00:00"
+}
