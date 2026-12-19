@@ -1,0 +1,17 @@
+{
+  "artifact_id": 17305595246,
+  "artifact_sha256": "011c3528b0e2fd58bbb57987833aad75a339cafceee369acc3eeab52a8762a92",
+  "created_at": "2026-12-19T10:27:36Z",
+  "files": {
+    "trials/role-window-gw16/benchmark.json": "c5f9c0d5d2362677edfcf81ed1a8989358de7359013d38977c212d5dc17d74f6",
+    "trials/role-window-gw16/captures.zip": "94a48e9d879fe83843d806a41f59345c8348aa93d0a3c34f85c0ab0a3c5cf2bb",
+    "trials/role-window-gw16/evidence.json": "331c9e47ad8d782b37a8b26dfd6ead9d5884f9113229dd0c557359fbfe01bb18",
+    "trials/role-window-gw16/recommendation.json": "18a15ca13aa38fcb2aeb40b6d40b620cd6a587f161ea2c2159ce653fed257b43",
+    "trials/role-window-gw16/run.json": "c9114f2b5900e95fdc7cd7be3a78fa19a2497a8962b2e2f5f062b3654260c82e"
+  },
+  "observed_at": "2026-12-19T10:27:37+00:00",
+  "packet_sha256": "3b148fafa7fe485cf57ed31d27083f452ce947ffe704cf6b044a9c2e7376c20c",
+  "provider": "GitHub Actions",
+  "repository_id": 1480978469,
+  "run_id": 50476196395
+}

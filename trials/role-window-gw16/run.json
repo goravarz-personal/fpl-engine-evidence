@@ -1,0 +1,7 @@
+{
+  "config_sha256": "02fe5d65bd254a1baf358d9c302ba3ad6b7386e25855c20f03fa793c9efd2274",
+  "variants": [
+    "recommendation",
+    "benchmark"
+  ]
+}
